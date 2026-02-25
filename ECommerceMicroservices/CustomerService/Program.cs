@@ -1,8 +1,11 @@
-
-using MediatR;
+﻿using MediatR;
 using Microsoft.EntityFrameworkCore;
 using CustomerService.Infrastructure.Data;
 using CustomerService.Infrastructure.Messaging;
+using CustomerService.Application.Commands;
+
+using FluentValidation;
+
 namespace CustomerService
 {
     public class Program
@@ -21,13 +24,22 @@ namespace CustomerService
                     )
                 ));
 
+            // ✅ REGISTER MEDIATR (YOU MISSED THIS)
             builder.Services.AddMediatR(cfg =>
                 cfg.RegisterServicesFromAssembly(typeof(Program).Assembly));
 
-            builder.Services.AddEndpointsApiExplorer();
-            builder.Services.AddSwaggerGen();
+            // ✅ REGISTER VALIDATION PIPELINE
+            builder.Services.AddTransient(
+                typeof(IPipelineBehavior<,>),
+                typeof(ValidationBehavior<,>));
+
+            // ✅ REGISTER FLUENT VALIDATORS
+            builder.Services.AddValidatorsFromAssemblyContaining<CreateCustomerCommand>();
 
             builder.Services.AddHostedService<OrderCreatedConsumer>();
+
+            builder.Services.AddEndpointsApiExplorer();
+            builder.Services.AddSwaggerGen();
 
             var app = builder.Build();
 

@@ -47,5 +47,18 @@ public class GetOrdersByCustomerHandlerTests
 
         // Assert
         result.Should().HaveCount(1);
+
+
+    }
+    [Fact]
+    public async Task Handle_Should_Return_Empty_When_No_Orders()
+    {
+        var handler = new GetOrdersByCustomerHandler(_context);
+
+        var query = new GetOrdersByCustomerQuery(Guid.NewGuid());
+
+        var result = await handler.Handle(query, CancellationToken.None);
+
+        result.Should().BeEmpty();
     }
 }

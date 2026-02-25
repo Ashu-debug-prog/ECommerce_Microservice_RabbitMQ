@@ -1,4 +1,3 @@
-
 using Microsoft.EntityFrameworkCore;
 using Polly;
 using Microsoft.Extensions.Caching.Distributed;
@@ -7,6 +6,10 @@ using OrderService.Infrastructure.Data;
 using MediatR;
 using OrderService.Application.Interfaces;
 using OrderService.Infrastructure.Messaging;
+using OrderService.Application.Commands;
+
+using FluentValidation;
+
 namespace OrderService
 {
     public class Program
@@ -27,10 +30,9 @@ namespace OrderService
 
             builder.Services.AddStackExchangeRedisCache(options =>
             {
-                options.Configuration = "localhost:6379";//redis server
+                options.Configuration = "localhost:6379";
                 options.InstanceName = "OrderService_";
             });
-
 
             builder.Services.AddHttpClient("CustomerService", client =>
             {
@@ -38,13 +40,22 @@ namespace OrderService
             })
             .AddPolicyHandler(GetCircuitBreakerPolicy());
 
+            // ? REGISTER MEDIATR (MISSING IN YOUR CODE)
             builder.Services.AddMediatR(cfg =>
                 cfg.RegisterServicesFromAssembly(typeof(Program).Assembly));
 
+            // ? REGISTER VALIDATION PIPELINE
+            builder.Services.AddTransient(
+                typeof(IPipelineBehavior<,>),
+                typeof(ValidationBehavior<,>));
+
+            // ? REGISTER FLUENT VALIDATORS
+            builder.Services.AddValidatorsFromAssemblyContaining<CreateOrderCommand>();
+
+            builder.Services.AddSingleton<IMessagePublisher, RabbitMqPublisher>();
 
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
-            builder.Services.AddSingleton<IMessagePublisher, RabbitMqPublisher>();
 
             var app = builder.Build();
 
