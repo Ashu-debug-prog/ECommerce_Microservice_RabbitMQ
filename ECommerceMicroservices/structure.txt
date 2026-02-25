@@ -1,0 +1,516 @@
+Folder PATH listing for volume New Volume
+Volume serial number is C05A-5369
+E:.
+¦   ECommerceMicroservices.sln
+¦   structure.txt
+¦   
++---CustomerService
+¦   ¦   appsettings.Development.json
+¦   ¦   appsettings.json
+¦   ¦   CustomerService.csproj
+¦   ¦   CustomerService.csproj.user
+¦   ¦   CustomerService.http
+¦   ¦   Program.cs
+¦   ¦   WeatherForecast.cs
+¦   ¦   
+¦   +---Application
+¦   ¦   +---Commands
+¦   ¦   ¦       CreateCustomerCommand.cs
+¦   ¦   ¦       
+¦   ¦   +---DTOs
+¦   ¦   ¦       CustomerDto.cs
+¦   ¦   ¦       
+¦   ¦   +---Events
+¦   ¦   ¦       OrderCreatedEvent.cs
+¦   ¦   ¦       
+¦   ¦   +---Handlers
+¦   ¦   ¦       CreateCustomerHandler.cs
+¦   ¦   ¦       GetCustomerByIdHandler.cs
+¦   ¦   ¦       
+¦   ¦   +---Messaging
+¦   ¦   ¦       OrderCreatedConsumer.cs
+¦   ¦   ¦       
+¦   ¦   +---Queries
+¦   ¦           GetCustomerByIdQuery.cs
+¦   ¦           
+¦   +---bin
+¦   ¦   +---Debug
+¦   ¦       +---net9.0
+¦   ¦           ¦   appsettings.Development.json
+¦   ¦           ¦   appsettings.json
+¦   ¦           ¦   CustomerService.deps.json
+¦   ¦           ¦   CustomerService.dll
+¦   ¦           ¦   CustomerService.exe
+¦   ¦           ¦   CustomerService.pdb
+¦   ¦           ¦   CustomerService.runtimeconfig.json
+¦   ¦           ¦   CustomerService.staticwebassets.endpoints.json
+¦   ¦           ¦   FluentValidation.DependencyInjectionExtensions.dll
+¦   ¦           ¦   FluentValidation.dll
+¦   ¦           ¦   Humanizer.dll
+¦   ¦           ¦   MediatR.Contracts.dll
+¦   ¦           ¦   MediatR.dll
+¦   ¦           ¦   Microsoft.AspNetCore.OpenApi.dll
+¦   ¦           ¦   Microsoft.Bcl.AsyncInterfaces.dll
+¦   ¦           ¦   Microsoft.Build.Locator.dll
+¦   ¦           ¦   Microsoft.CodeAnalysis.CSharp.dll
+¦   ¦           ¦   Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+¦   ¦           ¦   Microsoft.CodeAnalysis.dll
+¦   ¦           ¦   Microsoft.CodeAnalysis.Workspaces.dll
+¦   ¦           ¦   Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+¦   ¦           ¦   Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+¦   ¦           ¦   Microsoft.EntityFrameworkCore.Abstractions.dll
+¦   ¦           ¦   Microsoft.EntityFrameworkCore.Design.dll
+¦   ¦           ¦   Microsoft.EntityFrameworkCore.dll
+¦   ¦           ¦   Microsoft.EntityFrameworkCore.Relational.dll
+¦   ¦           ¦   Microsoft.Extensions.Caching.Abstractions.dll
+¦   ¦           ¦   Microsoft.Extensions.Caching.Memory.dll
+¦   ¦           ¦   Microsoft.Extensions.Configuration.Abstractions.dll
+¦   ¦           ¦   Microsoft.Extensions.DependencyInjection.Abstractions.dll
+¦   ¦           ¦   Microsoft.Extensions.DependencyInjection.dll
+¦   ¦           ¦   Microsoft.Extensions.DependencyModel.dll
+¦   ¦           ¦   Microsoft.Extensions.Logging.Abstractions.dll
+¦   ¦           ¦   Microsoft.Extensions.Logging.dll
+¦   ¦           ¦   Microsoft.Extensions.Options.dll
+¦   ¦           ¦   Microsoft.Extensions.Primitives.dll
+¦   ¦           ¦   Microsoft.IdentityModel.Abstractions.dll
+¦   ¦           ¦   Microsoft.IdentityModel.JsonWebTokens.dll
+¦   ¦           ¦   Microsoft.IdentityModel.Logging.dll
+¦   ¦           ¦   Microsoft.IdentityModel.Tokens.dll
+¦   ¦           ¦   Microsoft.OpenApi.dll
+¦   ¦           ¦   Mono.TextTemplating.dll
+¦   ¦           ¦   MySqlConnector.dll
+¦   ¦           ¦   Pomelo.EntityFrameworkCore.MySql.dll
+¦   ¦           ¦   RabbitMQ.Client.dll
+¦   ¦           ¦   Swashbuckle.AspNetCore.Swagger.dll
+¦   ¦           ¦   Swashbuckle.AspNetCore.SwaggerGen.dll
+¦   ¦           ¦   Swashbuckle.AspNetCore.SwaggerUI.dll
+¦   ¦           ¦   System.CodeDom.dll
+¦   ¦           ¦   System.Composition.AttributedModel.dll
+¦   ¦           ¦   System.Composition.Convention.dll
+¦   ¦           ¦   System.Composition.Hosting.dll
+¦   ¦           ¦   System.Composition.Runtime.dll
+¦   ¦           ¦   System.Composition.TypedParts.dll
+¦   ¦           ¦   System.Diagnostics.DiagnosticSource.dll
+¦   ¦           ¦   System.Text.Json.dll
+¦   ¦           ¦   
+¦   ¦           +---cs
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---de
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---es
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---fr
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---it
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---ja
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---ko
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---pl
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---pt-BR
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---ru
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---tr
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---zh-Hans
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦           ¦       
+¦   ¦           +---zh-Hant
+¦   ¦                   Microsoft.CodeAnalysis.CSharp.resources.dll
+¦   ¦                   Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+¦   ¦                   Microsoft.CodeAnalysis.resources.dll
+¦   ¦                   Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+¦   ¦                   Microsoft.CodeAnalysis.Workspaces.resources.dll
+¦   ¦                   
+¦   +---Controllers
+¦   ¦       CustomerController.cs
+¦   ¦       
+¦   +---Domain
+¦   ¦   +---Entities
+¦   ¦           Customer.cs
+¦   ¦           
+¦   +---Infrastructure
+¦   ¦   +---Data
+¦   ¦           AppDbContext.cs
+¦   ¦           
+¦   +---Migrations
+¦   ¦       20260220061858_InitialCreate.cs
+¦   ¦       20260220061858_InitialCreate.Designer.cs
+¦   ¦       AppDbContextModelSnapshot.cs
+¦   ¦       
+¦   +---obj
+¦   ¦   ¦   CustomerService.csproj.nuget.dgspec.json
+¦   ¦   ¦   CustomerService.csproj.nuget.g.props
+¦   ¦   ¦   CustomerService.csproj.nuget.g.targets
+¦   ¦   ¦   project.assets.json
+¦   ¦   ¦   project.nuget.cache
+¦   ¦   ¦   
+¦   ¦   +---Debug
+¦   ¦       +---net9.0
+¦   ¦           ¦   .NETCoreApp,Version=v9.0.AssemblyAttributes.cs
+¦   ¦           ¦   ApiEndpoints.json
+¦   ¦           ¦   apphost.exe
+¦   ¦           ¦   Customer.09A7C259.Up2Date
+¦   ¦           ¦   CustomerService.AssemblyInfo.cs
+¦   ¦           ¦   CustomerService.AssemblyInfoInputs.cache
+¦   ¦           ¦   CustomerService.assets.cache
+¦   ¦           ¦   CustomerService.csproj.AssemblyReference.cache
+¦   ¦           ¦   CustomerService.csproj.BuildWithSkipAnalyzers
+¦   ¦           ¦   CustomerService.csproj.CoreCompileInputs.cache
+¦   ¦           ¦   CustomerService.csproj.FileListAbsolute.txt
+¦   ¦           ¦   CustomerService.dll
+¦   ¦           ¦   CustomerService.GeneratedMSBuildEditorConfig.editorconfig
+¦   ¦           ¦   CustomerService.genruntimeconfig.cache
+¦   ¦           ¦   CustomerService.GlobalUsings.g.cs
+¦   ¦           ¦   CustomerService.MvcApplicationPartsAssemblyInfo.cache
+¦   ¦           ¦   CustomerService.MvcApplicationPartsAssemblyInfo.cs
+¦   ¦           ¦   CustomerService.pdb
+¦   ¦           ¦   staticwebassets.build.endpoints.json
+¦   ¦           ¦   staticwebassets.build.json
+¦   ¦           ¦   staticwebassets.references.upToDateCheck.txt
+¦   ¦           ¦   staticwebassets.removed.txt
+¦   ¦           ¦   
+¦   ¦           +---EndpointInfo
+¦   ¦           ¦       CustomerService.json
+¦   ¦           ¦       CustomerService.OpenApiFiles.cache
+¦   ¦           ¦       
+¦   ¦           +---ref
+¦   ¦           ¦       CustomerService.dll
+¦   ¦           ¦       
+¦   ¦           +---refint
+¦   ¦           ¦       CustomerService.dll
+¦   ¦           ¦       
+¦   ¦           +---staticwebassets
+¦   ¦                   msbuild.build.CustomerService.props
+¦   ¦                   msbuild.buildMultiTargeting.CustomerService.props
+¦   ¦                   msbuild.buildTransitive.CustomerService.props
+¦   ¦                   
+¦   +---Properties
+¦           launchSettings.json
+¦           
++---OrderService
+    ¦   appsettings.Development.json
+    ¦   appsettings.json
+    ¦   OrderService.csproj
+    ¦   OrderService.csproj.user
+    ¦   OrderService.http
+    ¦   Program.cs
+    ¦   WeatherForecast.cs
+    ¦   
+    +---Application
+    ¦   +---Commands
+    ¦   ¦       CreateOrderCommand.cs
+    ¦   ¦       
+    ¦   +---DTOs
+    ¦   ¦       OrderDto.cs
+    ¦   ¦       
+    ¦   +---Events
+    ¦   ¦       OrderCreatedEvent.cs
+    ¦   ¦       
+    ¦   +---Exceptions
+    ¦   ¦       ServiceUnavailableException.cs
+    ¦   ¦       
+    ¦   +---Handlers
+    ¦   ¦       CreateOrderHandler.cs
+    ¦   ¦       GetOrdersByCustomerHandler.cs
+    ¦   ¦       
+    ¦   +---Interfaces
+    ¦   ¦       IMessagePublisher.cs
+    ¦   ¦       
+    ¦   +---Messaging
+    ¦   ¦       RabbitMqPublisher.cs
+    ¦   ¦       
+    ¦   +---Queries
+    ¦           GetOrdersByCustomerQuery.cs
+    ¦           
+    +---bin
+    ¦   +---Debug
+    ¦       +---net9.0
+    ¦           ¦   appsettings.Development.json
+    ¦           ¦   appsettings.json
+    ¦           ¦   FluentValidation.DependencyInjectionExtensions.dll
+    ¦           ¦   FluentValidation.dll
+    ¦           ¦   Humanizer.dll
+    ¦           ¦   MediatR.Contracts.dll
+    ¦           ¦   MediatR.dll
+    ¦           ¦   Microsoft.Bcl.AsyncInterfaces.dll
+    ¦           ¦   Microsoft.Build.Locator.dll
+    ¦           ¦   Microsoft.CodeAnalysis.CSharp.dll
+    ¦           ¦   Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+    ¦           ¦   Microsoft.CodeAnalysis.dll
+    ¦           ¦   Microsoft.CodeAnalysis.Workspaces.dll
+    ¦           ¦   Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+    ¦           ¦   Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+    ¦           ¦   Microsoft.EntityFrameworkCore.Abstractions.dll
+    ¦           ¦   Microsoft.EntityFrameworkCore.Design.dll
+    ¦           ¦   Microsoft.EntityFrameworkCore.dll
+    ¦           ¦   Microsoft.EntityFrameworkCore.Relational.dll
+    ¦           ¦   Microsoft.Extensions.Caching.Abstractions.dll
+    ¦           ¦   Microsoft.Extensions.Caching.Memory.dll
+    ¦           ¦   Microsoft.Extensions.Caching.StackExchangeRedis.dll
+    ¦           ¦   Microsoft.Extensions.Configuration.Abstractions.dll
+    ¦           ¦   Microsoft.Extensions.Configuration.Binder.dll
+    ¦           ¦   Microsoft.Extensions.Configuration.dll
+    ¦           ¦   Microsoft.Extensions.DependencyInjection.Abstractions.dll
+    ¦           ¦   Microsoft.Extensions.DependencyInjection.dll
+    ¦           ¦   Microsoft.Extensions.DependencyModel.dll
+    ¦           ¦   Microsoft.Extensions.Diagnostics.Abstractions.dll
+    ¦           ¦   Microsoft.Extensions.Diagnostics.dll
+    ¦           ¦   Microsoft.Extensions.Http.dll
+    ¦           ¦   Microsoft.Extensions.Http.Polly.dll
+    ¦           ¦   Microsoft.Extensions.Logging.Abstractions.dll
+    ¦           ¦   Microsoft.Extensions.Logging.dll
+    ¦           ¦   Microsoft.Extensions.Options.ConfigurationExtensions.dll
+    ¦           ¦   Microsoft.Extensions.Options.dll
+    ¦           ¦   Microsoft.Extensions.Primitives.dll
+    ¦           ¦   Microsoft.IdentityModel.Abstractions.dll
+    ¦           ¦   Microsoft.IdentityModel.JsonWebTokens.dll
+    ¦           ¦   Microsoft.IdentityModel.Logging.dll
+    ¦           ¦   Microsoft.IdentityModel.Tokens.dll
+    ¦           ¦   Microsoft.OpenApi.dll
+    ¦           ¦   Mono.TextTemplating.dll
+    ¦           ¦   MySqlConnector.dll
+    ¦           ¦   OrderService.deps.json
+    ¦           ¦   OrderService.dll
+    ¦           ¦   OrderService.exe
+    ¦           ¦   OrderService.pdb
+    ¦           ¦   OrderService.runtimeconfig.json
+    ¦           ¦   OrderService.staticwebassets.endpoints.json
+    ¦           ¦   Pipelines.Sockets.Unofficial.dll
+    ¦           ¦   Polly.dll
+    ¦           ¦   Polly.Extensions.Http.dll
+    ¦           ¦   Pomelo.EntityFrameworkCore.MySql.dll
+    ¦           ¦   RabbitMQ.Client.dll
+    ¦           ¦   StackExchange.Redis.dll
+    ¦           ¦   Swashbuckle.AspNetCore.Swagger.dll
+    ¦           ¦   Swashbuckle.AspNetCore.SwaggerGen.dll
+    ¦           ¦   Swashbuckle.AspNetCore.SwaggerUI.dll
+    ¦           ¦   System.CodeDom.dll
+    ¦           ¦   System.Composition.AttributedModel.dll
+    ¦           ¦   System.Composition.Convention.dll
+    ¦           ¦   System.Composition.Hosting.dll
+    ¦           ¦   System.Composition.Runtime.dll
+    ¦           ¦   System.Composition.TypedParts.dll
+    ¦           ¦   System.Diagnostics.DiagnosticSource.dll
+    ¦           ¦   System.IO.Hashing.dll
+    ¦           ¦   System.Text.Json.dll
+    ¦           ¦   
+    ¦           +---cs
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---de
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---es
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---fr
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---it
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---ja
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---ko
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---pl
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---pt-BR
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---ru
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---tr
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---zh-Hans
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦           ¦       Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦           ¦       
+    ¦           +---zh-Hant
+    ¦                   Microsoft.CodeAnalysis.CSharp.resources.dll
+    ¦                   Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+    ¦                   Microsoft.CodeAnalysis.resources.dll
+    ¦                   Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+    ¦                   Microsoft.CodeAnalysis.Workspaces.resources.dll
+    ¦                   
+    +---Controllers
+    ¦       OrderController.cs
+    ¦       
+    +---Domain
+    ¦   +---Entities
+    ¦           Order.cs
+    ¦           
+    +---Infrastructure
+    ¦   +---Data
+    ¦           AppDbContext.cs
+    ¦           
+    +---Migrations
+    ¦       20260220072249_InitialCreate.cs
+    ¦       20260220072249_InitialCreate.Designer.cs
+    ¦       AppDbContextModelSnapshot.cs
+    ¦       
+    +---obj
+    ¦   ¦   OrderService.csproj.nuget.dgspec.json
+    ¦   ¦   OrderService.csproj.nuget.g.props
+    ¦   ¦   OrderService.csproj.nuget.g.targets
+    ¦   ¦   project.assets.json
+    ¦   ¦   project.nuget.cache
+    ¦   ¦   
+    ¦   +---Debug
+    ¦       +---net9.0
+    ¦           ¦   .NETCoreApp,Version=v9.0.AssemblyAttributes.cs
+    ¦           ¦   ApiEndpoints.json
+    ¦           ¦   apphost.exe
+    ¦           ¦   OrderSer.4493321F.Up2Date
+    ¦           ¦   OrderService.AssemblyInfo.cs
+    ¦           ¦   OrderService.AssemblyInfoInputs.cache
+    ¦           ¦   OrderService.assets.cache
+    ¦           ¦   OrderService.csproj.AssemblyReference.cache
+    ¦           ¦   OrderService.csproj.BuildWithSkipAnalyzers
+    ¦           ¦   OrderService.csproj.CoreCompileInputs.cache
+    ¦           ¦   OrderService.csproj.FileListAbsolute.txt
+    ¦           ¦   OrderService.dll
+    ¦           ¦   OrderService.GeneratedMSBuildEditorConfig.editorconfig
+    ¦           ¦   OrderService.genruntimeconfig.cache
+    ¦           ¦   OrderService.GlobalUsings.g.cs
+    ¦           ¦   OrderService.MvcApplicationPartsAssemblyInfo.cache
+    ¦           ¦   OrderService.MvcApplicationPartsAssemblyInfo.cs
+    ¦           ¦   OrderService.pdb
+    ¦           ¦   staticwebassets.build.endpoints.json
+    ¦           ¦   staticwebassets.build.json
+    ¦           ¦   staticwebassets.references.upToDateCheck.txt
+    ¦           ¦   staticwebassets.removed.txt
+    ¦           ¦   
+    ¦           +---EndpointInfo
+    ¦           ¦       OrderService.json
+    ¦           ¦       OrderService.OpenApiFiles.cache
+    ¦           ¦       
+    ¦           +---ref
+    ¦           ¦       OrderService.dll
+    ¦           ¦       
+    ¦           +---refint
+    ¦           ¦       OrderService.dll
+    ¦           ¦       
+    ¦           +---staticwebassets
+    ¦                   msbuild.build.OrderService.props
+    ¦                   msbuild.buildMultiTargeting.OrderService.props
+    ¦                   msbuild.buildTransitive.OrderService.props
+    ¦                   
+    +---Properties
+            launchSettings.json
+            
